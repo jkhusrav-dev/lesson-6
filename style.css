@@ -1,0 +1,32 @@
+.web {
+    width: 200px;
+    text-align: center;
+}
+
+body {
+    background-color: aliceblue;
+}
+
+.ggg {
+    width: 300px;
+    background-color: azure;
+}
+
+.name {
+    text-align: center;
+
+}
+
+.src {
+    text-align: center;
+}
+
+.qwerty {
+    color: white;
+    text-align: center;
+    background-color: rgb(50, 215, 50);
+    width: 100%;
+    height: 40px;
+    border: none;
+    font-size: 10px;
+}
